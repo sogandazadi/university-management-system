@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="819.0" prefWidth="1096.0" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.WeeklyTable">
+    <children>
+        <TableView fx:id="weeklyTable" layoutX="39.0" layoutY="106.0" prefHeight="607.0" prefWidth="1017.0" style="-fx-background-color: #ffffff;">
+            <columns>
+                <TableColumn fx:id="courseCol" prefWidth="170.0" text="Course " />
+                <TableColumn fx:id="satCol" prefWidth="170.0" text="Saturday" />
+                <TableColumn fx:id="sunCol" prefWidth="170.0" text="Sunday" />
+                <TableColumn fx:id="monCol" prefWidth="170.0" text="Monday" />
+            <TableColumn fx:id="tueCol" prefWidth="170.0" text="Tuesday" />
+            <TableColumn fx:id="wedCol" prefWidth="170.0" text="Wednesday" />
+            </columns>
+        </TableView>
+        <AnchorPane layoutX="-1.0" prefHeight="82.0" prefWidth="1097.0" style="-fx-background-color: #000000;">
+            <children>
+                <Label layoutX="56.0" layoutY="22.0" text="Weekly Table" textFill="WHITE">
+                    <font>
+                        <Font name="System Italic" size="20.0" />
+                    </font>
+                </Label>
+                <Button fx:id="back" layoutX="-10.0" layoutY="-18.0" mnemonicParsing="false" onAction="#back" style="-fx-background-color: #000000;" text="←" textFill="WHITE">
+                    <font>
+                        <Font size="30.0" />
+                    </font>
+                </Button>
+            </children>
+        </AnchorPane>
+    </children>
+</AnchorPane>

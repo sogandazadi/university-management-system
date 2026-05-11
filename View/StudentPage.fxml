@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="627.0" prefWidth="766.0" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.StudentPage">
+    <children>
+        <AnchorPane prefHeight="74.0" prefWidth="766.0" style="-fx-background-color: #25505a;">
+            <children>
+                <Label layoutX="72.0" layoutY="14.0" text="Student Menu" textFill="WHITE">
+                    <font>
+                        <Font name="System Italic" size="20.0" />
+                    </font>
+                </Label>
+            </children>
+        </AnchorPane>
+        <Button fx:id="presentedList" layoutX="159.0" layoutY="151.0" mnemonicParsing="false" onAction="#presentedList" prefHeight="37.0" prefWidth="459.0" style="-fx-background-color: #25505a;" text="Presented Courses list " textFill="WHITE">
+            <font>
+                <Font size="20.0" />
+            </font>
+        </Button>
+        <Button fx:id="changePass" layoutX="159.0" layoutY="243.0" mnemonicParsing="false" onAction="#changePass" prefHeight="44.0" prefWidth="459.0" style="-fx-background-color: #25505a;" text="Change Password" textFill="WHITE">
+            <font>
+                <Font size="20.0" />
+            </font>
+        </Button>
+        <Button fx:id="weeklyTable" layoutX="159.0" layoutY="339.0" mnemonicParsing="false" onAction="#weeklyTable" prefHeight="44.0" prefWidth="459.0" style="-fx-background-color: #25505a;" text="Weekly Table" textFill="WHITE">
+            <font>
+                <Font size="20.0" />
+            </font>
+        </Button>
+        <Button fx:id="scores" layoutX="159.0" layoutY="434.0" mnemonicParsing="false" onAction="#scores" prefHeight="44.0" prefWidth="459.0" style="-fx-background-color: #25505a;" text="GPA and scores" textFill="WHITE">
+            <font>
+                <Font size="20.0" />
+            </font>
+        </Button>
+        <Button fx:id="back" layoutY="-8.0" mnemonicParsing="false" onAction="#back" style="-fx-background-color: #25505a;" text="←" textFill="WHITE">
+            <font>
+                <Font size="30.0" />
+            </font>
+        </Button>
+    </children>
+</AnchorPane>
